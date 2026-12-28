@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">سالن رویداد نمونه</title><desc id="desc">یک صحنه با پرده نمایش و ردیف صندلی‌ها</desc>
+<rect width="1200" height="520" fill="#e8f1f8"/><rect x="120" y="55" width="960" height="260" rx="22" fill="#16324f"/>
+<rect x="260" y="95" width="680" height="180" rx="12" fill="#d9ecfb"/><text x="600" y="190" font-family="sans-serif" font-size="44" text-anchor="middle" fill="#16324f">WEB EVENT</text>
+<path d="M170 390h860" stroke="#9bb2c8" stroke-width="12" stroke-linecap="round"/>
+<g fill="#e0a84f"><rect x="210" y="360" width="95" height="95" rx="18"/><rect x="365" y="360" width="95" height="95" rx="18"/><rect x="520" y="360" width="95" height="95" rx="18"/><rect x="675" y="360" width="95" height="95" rx="18"/><rect x="830" y="360" width="95" height="95" rx="18"/></g>
+</svg>
